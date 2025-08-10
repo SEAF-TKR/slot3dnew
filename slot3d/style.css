@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background-image: url(public/saunarumu.png);
+    background-size: cover;
+    background-position: center;
+}
+canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+.ui{
+    position:fixed;
+    left:50%;
+    transform:translateX(-50%);
+    bottom:16px;
+    z-index:10;
+    display:flex;
+    gap:12px;
+    align-items:center
+}
+.btn{
+    appearance:none;
+    border:none;
+    padding:16px 32px;
+    border-radius:20px;
+    font-weight:800;
+    cursor:pointer;
+    background: linear-gradient(to bottom, #8B4513, #A0522D); /* Brown gradient for wood feel */
+    color: #FFF; /* White text for contrast */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5), 0 6px 6px rgba(0,0,0,0.3); /* Stronger, layered shadow */
+    border: 2px solid #6B3E1A; /* Darker brown border */
+    font-size:24px;
+    text-shadow:2px 2px 4px rgba(0,0,0,0.3);
+}

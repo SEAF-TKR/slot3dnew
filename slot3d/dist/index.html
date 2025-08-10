@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Slot 3D</title>
+    <style>
+      body { margin: 0; }
+      #app { position: relative; }
+      #slotCanvas { display: block; }
+      #startButton {
+        position: fixed;
+        bottom: 20px;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 1;
+        padding: 15px 30px;
+        font-size: 24px;
+        font-family: 'Helvetica Neue', 'Arial', sans-serif;
+        font-weight: bold;
+        color: white;
+        background: linear-gradient(45deg, #FF6B6B, #FFD93D);
+        border: none;
+        border-radius: 50px;
+        cursor: pointer;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        transition: all 0.3s ease;
+      }
+      #startButton:hover {
+        transform: translateX(-50%) scale(1.05);
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+      }
+      #winText {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 80px;
+        font-weight: bold;
+        color: #ffeb3b; /* Bright yellow */
+        text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #ffc107, 0 0 40px #ffc107;
+        z-index: 10;
+        display: none; /* Hidden by default */
+      }
+      #winText.show {
+        display: block;
+        animation: pop-in 1.5s forwards;
+      }
+      @keyframes pop-in {
+        0% { transform: translate(-50%, -50%) scale(0); opacity: 0; }
+        50% { transform: translate(-50%, -50%) scale(1.2); opacity: 1; }
+        100% { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+      }
+    </style>
+    <script type="module" crossorigin src="/assets/main-BVp_Tmn3.js"></script>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="slotCanvas"></canvas>
+      <div id="result"></div>
+      <div id="winText">整ったー</div>
+    </div>
+    <button id="startButton">整う</button>
+  </body>
+</html>
